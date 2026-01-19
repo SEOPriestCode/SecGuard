@@ -1,0 +1,5 @@
+{
+  "name": "SecOps Guard",
+  "description": "A frontend-first Security Operations Dashboard demonstrating threat monitoring, risk scoring heuristics, and administrative session management.",
+  "requestFramePermissions": []
+}
